@@ -5,4 +5,4 @@
 - [翻译规范](https://github.com/Whisker17/Seer-For-China/wiki/%E7%BF%BB%E8%AF%91%E8%A7%84%E8%8C%83)
 
 ## 帮助工具
-- [术语表]()
+- [术语表](https://github.com/Whisker17/Seer-For-China/wiki/%E6%9C%AF%E8%AF%AD%E8%A1%A8)
