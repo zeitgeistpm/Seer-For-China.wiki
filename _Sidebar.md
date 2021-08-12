@@ -13,6 +13,7 @@
 ## 活动链接
 - [积分赛规则](https://github.com/Whisker17/Seer-For-China#%E5%9F%BA%E6%9C%AC%E8%A7%84%E5%88%99)
 - [大使积分加成表](https://github.com/Whisker17/Seer-For-China#%E5%A4%A7%E4%BD%BF%E7%A7%AF%E5%88%86%E5%8A%A0%E6%88%90%E8%A1%A8)
+- [阶梯式奖励表](https://github.com/zeitgeistpm/Seer-For-China/blob/main/db/How-To-Build.md)
 - [任务申请教程](https://github.com/Whisker17/Seer-For-China/blob/main/bounty/How-To-Apply.md)
 - [个人数据库建立及维护教程](https://github.com/Whisker17/Seer-For-China/blob/main/db/How-To-Build.md)
 - [积分赛排行榜](https://github.com/Whisker17/Seer-For-China/tree/main/db#%E6%80%BB%E7%A7%AF%E5%88%86)
