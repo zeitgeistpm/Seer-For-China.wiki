@@ -1,4 +1,4 @@
-#积分赛资料库
+# 积分赛资料库
 
 ## 贡献前必读
 - [任务源文件提交指南](https://github.com/Whisker17/Seer-For-China/wiki/%E4%BB%BB%E5%8A%A1%E6%BA%90%E6%96%87%E4%BB%B6%E6%8F%90%E4%BA%A4%E6%8C%87%E5%8D%97)
