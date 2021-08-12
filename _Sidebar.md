@@ -17,3 +17,6 @@
 - [个人数据库建立及维护教程](https://github.com/Whisker17/Seer-For-China/blob/main/db/How-To-Build.md)
 - [积分赛排行榜](https://github.com/Whisker17/Seer-For-China/tree/main/db#%E6%80%BB%E7%A7%AF%E5%88%86)
 - [贡献方式汇总](https://github.com/Whisker17/Seer-For-China/tree/main/bounty#%E8%87%AA%E4%B8%BB%E8%B4%A1%E7%8C%AE)
+
+## 其他
+- [如何参与项目维护](https://github.com/zeitgeistpm/Seer-For-China/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E%E9%A1%B9%E7%9B%AE%E7%BB%B4%E6%8A%A4)
