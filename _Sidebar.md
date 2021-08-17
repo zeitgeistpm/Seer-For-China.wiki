@@ -9,6 +9,7 @@
 
 ## 帮助工具
 - [术语表](https://github.com/zeitgeistpm/Seer-For-China/wiki/%E6%9C%AF%E8%AF%AD%E8%A1%A8)
+- [名词解释]()
 
 ## 活动链接
 - [积分赛规则](https://github.com/zeitgeistpm/Seer-For-China#%E5%9F%BA%E6%9C%AC%E8%A7%84%E5%88%99)
