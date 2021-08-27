@@ -1,1 +1,2 @@
-Welcome to the Seer-For-China wiki!
+欢迎来到Zeitgeist Seer计划中国社区积分赛活动页面。
+在参与活动前，我们强烈推荐您阅读本界面的介绍，以熟悉参与方式。
